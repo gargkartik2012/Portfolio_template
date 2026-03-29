@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Dev Portfolio - Temple Run Theme</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Hero Section with 3D Canvas -->
+    <section id="hero">
+        <canvas id="three-canvas"></canvas>
+        <div class="hero-orbits">
+            <span class="orbit orbit-1"></span>
+            <span class="orbit orbit-2"></span>
+            <span class="orbit orbit-3"></span>
+        </div>
+        <div class="hero-stripes"></div>
+        <div class="hero-beacons">
+            <span class="beacon beacon-1"></span>
+            <span class="beacon beacon-2"></span>
+            <span class="beacon beacon-3"></span>
+        </div>
+        <div class="hero-content">
+            <div class="hero-copy">
+                <p class="eyebrow">Future-proof AR & 3D mobile worlds</p>
+                <h1 class="runner-text">Endless Runner Dev</h1>
+                <p class="hero-subtitle">Game Developer crafting slow-burn narrative runners, immersive jungle quests, and PUBG-inspired battle dreams.</p>
+            </div>
+            <div class="hero-actions">
+                <a href="#projects" class="cta">Explore My Games</a>
+                <div class="hero-tagline">
+                    <span>Now building:</span>
+                    <strong>Procedural temple run with tactical loot drops.</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Passionate game developer specializing in endless runners and 3D adventures. Creator of high-performance mobile games with dynamic obstacles and smooth animations.</p>
+            <div class="skills">
+                <div class="skill">Unity</div>
+                <div class="skill">Three.js</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">C#</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="studio">
+        <div class="container">
+            <h2>Studio Playbook</h2>
+            <div class="studio-grid">
+                <article>
+                    <h3>Motion first</h3>
+                    <p>Micro-transitions, parallax debris, and frame-perfect animations let players feel every sprint and leap.</p>
+                </article>
+                <article>
+                    <h3>Systems thinking</h3>
+                    <p>Enemy patterns, loot cadence, and UI flare are hooked to a single math-driven scheduler.</p>
+                </article>
+                <article>
+                    <h3>Player-led</h3>
+                    <p>Telemetry-informed difficulty, real-time feedback, and cinematic loot poker keep every run tense.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2>Featured Builds</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Temple Run Redux</h3>
+                    <p>Custom pathfinding + temple lighting, inspired by my endless runner prototypes.</p>
+                    <div class="code-snippet">
+                        <code>player.speed = lerp(5, 12, stamina / 100);</code>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <h3>PUBG-Style Drop</h3>
+                    <p>Dynamic air drops with cinematic tracers and glinting helmets.</p>
+                    <div class="code-snippet">
+                        <code>state.tracers.forEach(trace =&gt; trace.life -= delta * 0.8);</code>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Reels -->
+    <section id="reels">
+        <div class="container">
+            <h2>Project Reels</h2>
+            <p class="section-lede">Captured gameplay snippets to show pacing, lighting treatment, and character bursts.</p>
+            <div class="video-grid">
+                <article class="video-card">
+                    <video controls poster="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80">
+                        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-meta">
+                        <h3>Temple Sprint Demo</h3>
+                        <p>Recorded on-device to highlight procedural lighting and reactive VFX work.</p>
+                    </div>
+                </article>
+                <article class="video-card">
+                    <video controls poster="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80">
+                        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-meta">
+                        <h3>PUBG Recoil Study</h3>
+                        <p>Slow motion capture showing tracer timing, impact spawn, and HUD clarity.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <form>
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
